@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CANCap</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_permission_required">USB permission required</string>
+    <string name="status_no_adapter">No SLCAN adapter detected</string>
+    <string name="status_capturing">Capturing</string>
+    <string name="action_share_capture">Share capture</string>
+</resources>
